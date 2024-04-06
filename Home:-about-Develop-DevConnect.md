@@ -1,4 +1,4 @@
-# Welcome to the DevConnect wiki!
+
 
 ## 技術スタック
 
