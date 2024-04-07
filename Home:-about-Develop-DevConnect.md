@@ -11,7 +11,7 @@ Frontend開発
 ### 🌷Backend
 - **Backend architecture**: [DDD](https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf)・[Onion Architecture](https://jeffreypalermo.com/tag/onion-architecture/)
 - **framework**: [Springboot(ver3.2.4)](https://spring.io/)
-- build system: [Gradle](https://gradle.org/)
+- **build system**: [Gradle](https://gradle.org/)
 - **language**: [Kotlin](https://kotlinlang.org/docs/home.html)
 - **DB**: [MySQL](https://www.mysql.com/)
 
