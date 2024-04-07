@@ -4,7 +4,7 @@
 - [Airi Narita](https://github.com/AiriNarita)
 アプリ企画、設計全般、Backend開発
 - [Jongseok Lee](https://github.com/jonsoku-dev)
-Frontend開発
+Frontend開発　code reviewing
 
 ## 技術スタック
 
