@@ -34,6 +34,7 @@ Frontend開発　code reviewing
 
 ## 開発ドキュメント・機能仕様書etc
 
+- ドメインモデル図：　[別リポジトリ(DevConnect-Documents)](https://github.com/AiriNarita/DevConnect-Documents)
 - [機能一覧](https://github.com/AiriNarita/DevConnect/blob/main/docs/requirements/functions.md)
 - [画面設計(Figma)](https://www.figma.com/file/RTR4YWlsQ5UUExFW463PSo/DevConnect?type=design&node-id=0-1&mode=design&t=Kh2z3Ah0hr852bDM-0)
 - [DB設計](https://github.com/AiriNarita/DevConnect/blob/main/docs/requirements/DbDesign.md)
