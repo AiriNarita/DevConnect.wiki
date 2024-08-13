@@ -19,8 +19,8 @@ Frontend開発　code reviewing
 | Dependencies| 概要| version|
 | ---| --- | --- | 
 |[Spring Web](https://mvnrepository.com/artifact/org.springframework/spring-web) | Build web, including RESTful, applications using Spring MVC. Uses [Apache Tomcat](https://tomcat.apache.org/) as the default embedded container.| |
-| [Lombok](https://www.baeldung.com/intro-to-project-lombok)|Java annotation library which helps to reduce boilerplate code. | |
-| [Spring Data JDBC](https://mvnrepository.com/artifact/org.springframework.data/spring-data-jdbc)|Persist data in SQL stores with plain JDBC using Spring Data. | |
+| [Doma2](https://doma.readthedocs.io/ja/stable/)|Domain 2 is a database access framework for Java 8+|latest |
+| [Spring Security](https://spring.io/projects/spring-security)|Spring Security is a powerful and highly customizable authentication and access-control framework.  |latest |
 
 ※追加するかも？
 
